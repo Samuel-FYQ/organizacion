@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Último acertijo: Niveles de organización</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🧠 Último acertijo</h1>
+  <p>Arrastra los elementos para ordenarlos de menor a mayor nivel de organización biológica. Si aciertas, se revelará el código final.</p>
+
+  <ul id="sortable">
+    <li draggable="true">Órgano</li>
+    <li draggable="true">Tejido</li>
+    <li draggable="true">Organismo</li>
+    <li draggable="true">Célula</li>
+    <li draggable="true">Aparato</li>
+  </ul>
+
+  <button onclick="checkOrder()">Verificar orden</button>
+  <p id="code-message"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
